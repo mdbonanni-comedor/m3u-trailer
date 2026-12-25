@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261224">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261225">
 <channel id="RTS.ec@SD"><display-name>RTS</display-name><icon src="https://cdn-proxymedia-digicert.tv-fr-cdn.orange.net/api/v1/images/2090%2Flogos%2Fv2%2Flogos%2Flivetv_rts%2F20230515_122020%2FmobileAppliDark%2Flogo_183x183.png?service=LIVE&amp;amp;device=W_PC"/></channel>
 <channel id="EcuadorTV.ec@SD"><display-name>Canal Ecuador TV</display-name><icon src="https://i.imgur.com/hj6EYwe.png"/></channel>
 <channel id="Ecuavisa.ec@SD"><display-name>Canal Ecuavisa (Ecuador)</display-name><icon src="https://i.imgur.com/Hl5wowk.png"/></channel>
@@ -8,295 +8,305 @@
 <channel id="Teleamazonas.ec@SD"><display-name>Canal Teleamazonas</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png"/></channel>
 <channel id="ClicTV.ec@SD"><display-name>Clic</display-name><icon src="https://i.imgur.com/bvSLm9U.png"/></channel>
 <channel id="MakroDigitalTelevision.ec@SD"><display-name>MakroDigital Television</display-name><icon src="https://makrodigitaltelevision.com/logo.jpg"/></channel>
-<programme start="20261224033000 +0000" stop="20261224063000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261224063000 +0000" stop="20261224073000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
-<programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Noticiero Quichua Willaykuna</title></programme>
-<programme start="20261224080000 +0000" stop="20261224100000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261224100000 +0000" stop="20261224120000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
-<programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
-<programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
-<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Hola,¿qué hace?</title></programme>
-<programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261224160000 +0000" stop="20261224165000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
-<programme start="20261224165000 +0000" stop="20261224170000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Tierra y Mar</title></programme>
-<programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Educa</title></programme>
-<programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
-<programme start="20261224183000 +0000" stop="20261224203000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
-<programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
-<programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Desde Cero</title></programme>
-<programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
-<programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
-<programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
-<programme start="20261225023000 +0000" stop="20261225033000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261225033000 +0000" stop="20261225063000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261225033000 +0000" stop="20261225063000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261225063000 +0000" stop="20261225073000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
-<programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Noticiero Quichua Willaykuna</title></programme>
-<programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261225120000 +0000" stop="20261225130000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
-<programme start="20261225130000 +0000" stop="20261225140000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
-<programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
-<programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Hola,¿qué hace?</title></programme>
-<programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261225160000 +0000" stop="20261225165000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
-<programme start="20261225165000 +0000" stop="20261225170000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Tierra y Mar</title></programme>
-<programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Educa</title></programme>
-<programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
-<programme start="20261225183000 +0000" stop="20261225203000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
-<programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
-<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Desde Cero</title></programme>
-<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
-<programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
-<programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
-<programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
-<programme start="20261226033000 +0000" stop="20261226080000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
-<programme start="20261224020000 +0000" stop="20261224070000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Telenovela</title></programme>
-<programme start="20261224070000 +0000" stop="20261224075000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Telenovela</title></programme>
-<programme start="20261224075000 +0000" stop="20261224085500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Televistazo</title></programme>
-<programme start="20261224085500 +0000" stop="20261224093000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Contacto directo en Televistazo</title></programme>
-<programme start="20261224093000 +0000" stop="20261224113000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Televistazo</title></programme>
-<programme start="20261224113000 +0000" stop="20261224150000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">En contacto</title></programme>
-<programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Televistazo</title></programme>
-<programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Beethoven una aventura navideña</title></programme>
-<programme start="20261224180000 +0000" stop="20261224200000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Toy Story 2</title></programme>
-<programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Shrek 2</title></programme>
-<programme start="20261224210000 +0000" stop="20261225000000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Sagrada familia</title></programme>
-<programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">A Bocelli Family Christmas</title></programme>
-<programme start="20261225010000 +0000" stop="20261225023000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Una Navidad de locos</title></programme>
-<programme start="20261225023000 +0000" stop="20261225040000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Misa de Navidad</title></programme>
-<programme start="20261225040000 +0000" stop="20261225070000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Combo amarillo</title></programme>
-<programme start="20261225040000 +0000" stop="20261225070000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Combo amarillo</title></programme>
-<programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Doctor Dolittle</title></programme>
-<programme start="20261225090000 +0000" stop="20261225110000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Hada por accidente</title></programme>
-<programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Mundo TV</title></programme>
-<programme start="20261225120000 +0000" stop="20261225141500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Jumanji Próximo nivel</title></programme>
-<programme start="20261225141500 +0000" stop="20261225164500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Jurassic World Dominion</title></programme>
-<programme start="20261225164500 +0000" stop="20261225190000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Iron Man 2</title><desc lang="es">El magnate Tony Stark es el superhéroe Iron Man, el gobierno presiona para que comparta su tecnología, pero nuevas amenazas desean hacerse de la tecnología.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/iron_man_2.jpg</image></programme>
-<programme start="20261225190000 +0000" stop="20261225220000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Vengadores: Infinity War</title><desc lang="es">Un nuevo peligro ha surgido de las sombras cósmicas: Thanos, su objetivo es recoger las 6 piedras infinitas para dominar el universo a su antojo.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/vengadores_infinity_war.jpg</image></programme>
-<programme start="20261225220000 +0000" stop="20261226000000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Escarabajo azul</title></programme>
-<programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Gran Turismo</title></programme>
-<programme start="20261226020000 +0000" stop="20261226033000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Querido santa</title></programme>
-<programme start="20261226033000 +0000" stop="20261226070000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Telenovela</title></programme>
-<programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
-<programme start="20261224060000 +0000" stop="20261224080000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo</title></programme>
-<programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo al amanecer</title></programme>
-<programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Contacto Directo</title></programme>
-<programme start="20261224093000 +0000" stop="20261224113000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo en la comunidad</title></programme>
-<programme start="20261224113000 +0000" stop="20261224150000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">En Contacto</title></programme>
-<programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo</title></programme>
-<programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
-<programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
-<programme start="20261224173000 +0000" stop="20261224183000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Secretos</title></programme>
-<programme start="20261224183000 +0000" stop="20261224193000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Milagros</title></programme>
-<programme start="20261224193000 +0000" stop="20261224200000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Programa Pagado</title></programme>
-<programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
-<programme start="20261224210000 +0000" stop="20261224223000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Misa de Navidad</title></programme>
-<programme start="20261224223000 +0000" stop="20261225000000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Ojitos hechiceros</title></programme>
-<programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
-<programme start="20261225003000 +0000" stop="20261225010000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
-<programme start="20261225010000 +0000" stop="20261225013000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
-<programme start="20261225033000 +0000" stop="20261225043000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
-<programme start="20261225060000 +0000" stop="20261225070000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Milagros</title></programme>
-<programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo</title></programme>
-<programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Medita conmigo</title></programme>
-<programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Saberes milenarios</title></programme>
-<programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Vive al máximo</title></programme>
-<programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
-<programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Energía pilates</title></programme>
-<programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Vive fit</title></programme>
-<programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
-<programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Pan Nuestro</title></programme>
-<programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
-<programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
-<programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
-<programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
-<programme start="20261225163000 +0000" stop="20261225173000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Secretos</title></programme>
-<programme start="20261225173000 +0000" stop="20261225183000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Milagros</title></programme>
-<programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
-<programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Programa Pagado</title></programme>
-<programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
-<programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
-<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Ojitos hechiceros</title></programme>
-<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Ojitos hechiceros</title></programme>
-<programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
-<programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
-<programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
-<programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
-<programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
-<programme start="20261224020000 +0000" stop="20261224080000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación</title></programme>
-<programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pare de sufrir</title></programme>
-<programme start="20261224083000 +0000" stop="20261224110000 +0000" channel="Gamavision.ec@SD"><title lang="es">Gamavisión - La revista Especial navideño</title></programme>
-<programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="Gamavision.ec@SD"><title lang="es">Ventas Mundo TV</title></programme>
-<programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="Gamavision.ec@SD"><title lang="es">Vidas y bebidas</title></programme>
-<programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="Gamavision.ec@SD"><title lang="es">Con Olor a Región</title></programme>
-<programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="Gamavision.ec@SD"><title lang="es">De aquí soy</title></programme>
-<programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Gamavision.ec@SD"><title lang="es">Catadores</title></programme>
-<programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Gamavision.ec@SD"><title lang="es">Conquista del sabor</title></programme>
-<programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pelicula para nosotros</title></programme>
-<programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="Gamavision.ec@SD"><title lang="es">A puro chile</title></programme>
-<programme start="20261224173000 +0000" stop="20261224183000 +0000" channel="Gamavision.ec@SD"><title lang="es">Puro Teatro</title></programme>
-<programme start="20261224183000 +0000" stop="20261224220000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
-<programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pelicula para nosotros</title></programme>
-<programme start="20261224230000 +0000" stop="20261225000000 +0000" channel="Gamavision.ec@SD"><title lang="es">Virgencitas Ecuador</title></programme>
-<programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
-<programme start="20261225020000 +0000" stop="20261225080000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación</title></programme>
-<programme start="20261225020000 +0000" stop="20261225080000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación</title></programme>
-<programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pare de sufrir</title></programme>
-<programme start="20261225083000 +0000" stop="20261225110000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
-<programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="Gamavision.ec@SD"><title lang="es">Ventas Mundo TV</title></programme>
-<programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="Gamavision.ec@SD"><title lang="es">Vidas y bebidas</title></programme>
-<programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="Gamavision.ec@SD"><title lang="es">Con Olor a Región</title></programme>
-<programme start="20261225130000 +0000" stop="20261225140000 +0000" channel="Gamavision.ec@SD"><title lang="es">Conquista del sabor</title></programme>
-<programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="Gamavision.ec@SD"><title lang="es">Catadores</title></programme>
-<programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="Gamavision.ec@SD"><title lang="es">Conquista del sabor</title></programme>
-<programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pelicula para nosotros</title></programme>
-<programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
-<programme start="20261225173000 +0000" stop="20261225183000 +0000" channel="Gamavision.ec@SD"><title lang="es">Puro Teatro</title></programme>
-<programme start="20261225183000 +0000" stop="20261225220000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
-<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pelicula para nosotros</title></programme>
-<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="Gamavision.ec@SD"><title lang="es">Virgencitas Ecuador</title></programme>
-<programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
-<programme start="20261226020000 +0000" stop="20261226080000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación</title></programme>
-<programme start="20261224050000 +0000" stop="20261224053000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
-<programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
-<programme start="20261224060000 +0000" stop="20261224063000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
-<programme start="20261224063000 +0000" stop="20261224070000 +0000" channel="IntiTV.ec@SD"><title lang="es">Yoga terapia</title></programme>
-<programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive fit</title></programme>
-<programme start="20261224080000 +0000" stop="20261224083000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
-<programme start="20261224083000 +0000" stop="20261224090000 +0000" channel="IntiTV.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
-<programme start="20261224090000 +0000" stop="20261224093000 +0000" channel="IntiTV.ec@SD"><title lang="es">Inteligencia ancestral</title></programme>
-<programme start="20261224093000 +0000" stop="20261224103000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
-<programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="IntiTV.ec@SD"><title lang="es">Mamás que hacen historia</title></programme>
-<programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
-<programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="IntiTV.ec@SD"><title lang="es">Searching for Answers</title></programme>
-<programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
-<programme start="20261224130000 +0000" stop="20261224133000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
-<programme start="20261224133000 +0000" stop="20261224140000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
-<programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
-<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="IntiTV.ec@SD"><title lang="es">Transición hacia la sanación</title></programme>
-<programme start="20261224150000 +0000" stop="20261224153000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
-<programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="IntiTV.ec@SD"><title lang="es">Science of the Soul</title></programme>
-<programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261224163000 +0000" stop="20261224173000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ruta ancestral</title></programme>
-<programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
-<programme start="20261224180000 +0000" stop="20261224183000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
-<programme start="20261224183000 +0000" stop="20261224190000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sanaciones con Bob Linde</title></programme>
-<programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
-<programme start="20261224200000 +0000" stop="20261224203000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261224203000 +0000" stop="20261224210000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
-<programme start="20261224220000 +0000" stop="20261224223000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive verde &amp; rebelde</title></programme>
-<programme start="20261224223000 +0000" stop="20261224230000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
-<programme start="20261224230000 +0000" stop="20261224233000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
-<programme start="20261224233000 +0000" stop="20261225000000 +0000" channel="IntiTV.ec@SD"><title lang="es">Amarquía</title></programme>
-<programme start="20261225000000 +0000" stop="20261225003000 +0000" channel="IntiTV.ec@SD"><title lang="es">Muertes de películas</title></programme>
-<programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="IntiTV.ec@SD"><title lang="es">La profecía del munay</title></programme>
-<programme start="20261225013000 +0000" stop="20261225023000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
-<programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
-<programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
-<programme start="20261225033000 +0000" stop="20261225043000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ser</title></programme>
-<programme start="20261225043000 +0000" stop="20261225050000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
-<programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
-<programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
-<programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
-<programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="IntiTV.ec@SD"><title lang="es">Yoga terapia</title></programme>
-<programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive fit</title></programme>
-<programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
-<programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="IntiTV.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
-<programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="IntiTV.ec@SD"><title lang="es">Inteligencia ancestral</title></programme>
-<programme start="20261225093000 +0000" stop="20261225103000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
-<programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="IntiTV.ec@SD"><title lang="es">Mamás que hacen historia</title></programme>
-<programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
-<programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="IntiTV.ec@SD"><title lang="es">Searching for Answers</title></programme>
-<programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
-<programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
-<programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
-<programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
-<programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="IntiTV.ec@SD"><title lang="es">Transición hacia la sanación</title></programme>
-<programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
-<programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="IntiTV.ec@SD"><title lang="es">Science of the Soul</title></programme>
-<programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261225163000 +0000" stop="20261225173000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ruta ancestral</title></programme>
-<programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
-<programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
-<programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sanaciones con Bob Linde</title></programme>
-<programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
-<programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
-<programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
-<programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive verde &amp; rebelde</title></programme>
-<programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
-<programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
-<programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="IntiTV.ec@SD"><title lang="es">Amarquía</title></programme>
-<programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="IntiTV.ec@SD"><title lang="es">Muertes de películas</title></programme>
-<programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="IntiTV.ec@SD"><title lang="es">Documental Amarukan, el retorno de la pachamama</title></programme>
-<programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
-<programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
-<programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
-<programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ser</title></programme>
-<programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
-<programme start="20261224050000 +0000" stop="20261224054500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Juana la virgen</title></programme>
-<programme start="20261224054500 +0000" stop="20261224060000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chapulín Colorado</title><desc lang="es">Una serie creada por Roberto Gómez Bolaños que relata las aventuras de un Superhéroe, reconocido por su Chipote Chillón y sus divertidas frases.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chapulin_colorado.jpg</image></programme>
-<programme start="20261224060000 +0000" stop="20261224061500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Derbez en cuando</title></programme>
-<programme start="20261224061500 +0000" stop="20261224064500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
-<programme start="20261224064500 +0000" stop="20261224070000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
-<programme start="20261224070000 +0000" stop="20261224074500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Estelar</title></programme>
-<programme start="20261224074500 +0000" stop="20261224113000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Matinal</title></programme>
-<programme start="20261224113000 +0000" stop="20261224140000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">EsTAmañana</title></programme>
-<programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Como dice el dicho</title></programme>
-<programme start="20261224150000 +0000" stop="20261224170000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Central</title></programme>
-<programme start="20261224170000 +0000" stop="20261224183000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Mi corazón es tuyo</title></programme>
-<programme start="20261224183000 +0000" stop="20261224200000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Porque El Amor Manda</title></programme>
-<programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
-<programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">100 Ecuatorianos dicen</title></programme>
-<programme start="20261224220000 +0000" stop="20261224230000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Estelar</title></programme>
-<programme start="20261224230000 +0000" stop="20261225003000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
-<programme start="20261225003000 +0000" stop="20261225013000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pecados y rosas</title></programme>
-<programme start="20261225013000 +0000" stop="20261225020000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Deporte Total</title></programme>
-<programme start="20261225020000 +0000" stop="20261225030000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pasión y Poder</title></programme>
-<programme start="20261225030000 +0000" stop="20261225041500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
-<programme start="20261225041500 +0000" stop="20261225050000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">C.S.I. Miami</title><desc lang="es">Investigadores con grandes habilidades salen a las calles, playas y pantanos de Miami con un Humvee y la capacidad de arrestar a cualquier sospechoso.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/csi_miami.jpg</image></programme>
-<programme start="20261225050000 +0000" stop="20261225054500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Juana la virgen</title></programme>
-<programme start="20261225054500 +0000" stop="20261225061500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chapulín Colorado</title><desc lang="es">Una serie creada por Roberto Gómez Bolaños que relata las aventuras de un Superhéroe, reconocido por su Chipote Chillón y sus divertidas frases.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chapulin_colorado.jpg</image></programme>
-<programme start="20261225061500 +0000" stop="20261225070000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
-<programme start="20261225070000 +0000" stop="20261225074500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Estelar</title></programme>
-<programme start="20261225074500 +0000" stop="20261225113000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Matinal</title></programme>
-<programme start="20261225113000 +0000" stop="20261225140000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">EsTAmañana</title></programme>
-<programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Como dice el dicho</title></programme>
-<programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Central</title></programme>
-<programme start="20261225170000 +0000" stop="20261225183000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Mi corazón es tuyo</title></programme>
-<programme start="20261225183000 +0000" stop="20261225200000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Porque El Amor Manda</title></programme>
-<programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
-<programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">100 Ecuatorianos dicen</title></programme>
-<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Estelar</title></programme>
-<programme start="20261225230000 +0000" stop="20261226003000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
-<programme start="20261226003000 +0000" stop="20261226013000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pecados y rosas</title></programme>
-<programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Deporte Total</title></programme>
-<programme start="20261226020000 +0000" stop="20261226021500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pasión y Poder</title></programme>
-<programme start="20261226021500 +0000" stop="20261226030000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pasión y Poder</title></programme>
-<programme start="20261226030000 +0000" stop="20261226041500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
-<programme start="20261226041500 +0000" stop="20261226050000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">C.S.I. Miami</title><desc lang="es">Investigadores con grandes habilidades salen a las calles, playas y pantanos de Miami con un Humvee y la capacidad de arrestar a cualquier sospechoso.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/csi_miami.jpg</image></programme>
+<programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261225053000 +0000" stop="20261225063000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261225063000 +0000" stop="20261225093000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
+<programme start="20261225093000 +0000" stop="20261225103000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
+<programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Noticiero Quichua Willaykuna</title></programme>
+<programme start="20261225110000 +0000" stop="20261225130000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261225130000 +0000" stop="20261225150000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
+<programme start="20261225150000 +0000" stop="20261225160000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
+<programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
+<programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Hola,¿qué hace?</title></programme>
+<programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261225190000 +0000" stop="20261225195000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
+<programme start="20261225195000 +0000" stop="20261225200000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Tierra y Mar</title></programme>
+<programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Educa</title></programme>
+<programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
+<programme start="20261225213000 +0000" stop="20261225233000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
+<programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
+<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
+<programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Desde Cero</title></programme>
+<programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
+<programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
+<programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261226053000 +0000" stop="20261226063000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261226063000 +0000" stop="20261226110000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
+<programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Noticiero Quichua Willaykuna</title></programme>
+<programme start="20261226113000 +0000" stop="20261226123000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Desde Cero</title></programme>
+<programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
+<programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Café TV</title></programme>
+<programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
+<programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Desde Cero</title></programme>
+<programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Rodando Ecuador</title></programme>
+<programme start="20261226200000 +0000" stop="20261226223000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Educa</title></programme>
+<programme start="20261226223000 +0000" stop="20261226233000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Infantiles</title></programme>
+<programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Fanático</title></programme>
+<programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261227013000 +0000" stop="20261227023000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Esta es mi canción</title></programme>
+<programme start="20261227023000 +0000" stop="20261227033000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Cortometraje</title></programme>
+<programme start="20261227033000 +0000" stop="20261227043000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Próxima parada</title></programme>
+<programme start="20261227043000 +0000" stop="20261227053000 +0000" channel="EcuadorTV.ec@SD"><title lang="es">Telediario</title></programme>
+<programme start="20261225040000 +0000" stop="20261225053000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Una Navidad de locos</title></programme>
+<programme start="20261225053000 +0000" stop="20261225070000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Misa de Navidad</title></programme>
+<programme start="20261225070000 +0000" stop="20261225100000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Combo amarillo</title></programme>
+<programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Doctor Dolittle</title></programme>
+<programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Hada por accidente</title></programme>
+<programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Mundo TV</title></programme>
+<programme start="20261225150000 +0000" stop="20261225171500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Jumanji Próximo nivel</title></programme>
+<programme start="20261225171500 +0000" stop="20261225194500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Jurassic World Dominion</title></programme>
+<programme start="20261225194500 +0000" stop="20261225220000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Iron Man 2</title><desc lang="es">El magnate Tony Stark es el superhéroe Iron Man, el gobierno presiona para que comparta su tecnología, pero nuevas amenazas desean hacerse de la tecnología.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/iron_man_2.jpg</image></programme>
+<programme start="20261225220000 +0000" stop="20261226010000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Vengadores: Infinity War</title><desc lang="es">Un nuevo peligro ha surgido de las sombras cósmicas: Thanos, su objetivo es recoger las 6 piedras infinitas para dominar el universo a su antojo.</desc><image>https://imagenes.gatotv.com/categorias/peliculas/miniatura/vengadores_infinity_war.jpg</image></programme>
+<programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Escarabajo azul</title></programme>
+<programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Gran Turismo</title></programme>
+<programme start="20261226050000 +0000" stop="20261226063000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Querido santa</title></programme>
+<programme start="20261226063000 +0000" stop="20261226100000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Telenovela</title></programme>
+<programme start="20261226100000 +0000" stop="20261226104500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261226104500 +0000" stop="20261226110000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Combo amarillo</title></programme>
+<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">A Team</title></programme>
+<programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Ventas Mundo TV</title></programme>
+<programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Tventas</title></programme>
+<programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Pan Nuestro</title></programme>
+<programme start="20261226143000 +0000" stop="20261226153000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Compañía 593</title></programme>
+<programme start="20261226153000 +0000" stop="20261226163000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Historias de la vírgen morena</title></programme>
+<programme start="20261226163000 +0000" stop="20261226193000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Más sabe el Diablo</title></programme>
+<programme start="20261226193000 +0000" stop="20261226220000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Carita de Ángel</title></programme>
+<programme start="20261226220000 +0000" stop="20261227000000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Shrek 3</title></programme>
+<programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Televistazo</title></programme>
+<programme start="20261227003000 +0000" stop="20261227023000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Noche sin paz</title></programme>
+<programme start="20261227023000 +0000" stop="20261227043000 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Takers</title></programme>
+<programme start="20261227043000 +0000" stop="20261227054500 +0000" channel="Ecuavisa.ec@SD"><title lang="es">Chicago Fire</title><desc lang="es">Las vidas cotidianas de los héroes comprometidos con su trabajo en el equipo de incendios de la ciudad de Chicago arriesgando sus vidas para salvar a otros.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/chicago_fire.jpg</image></programme>
+<programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
+<programme start="20261225063000 +0000" stop="20261225073000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
+<programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Milagros</title></programme>
+<programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo</title></programme>
+<programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Medita conmigo</title></programme>
+<programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Saberes milenarios</title></programme>
+<programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Vive al máximo</title></programme>
+<programme start="20261225130000 +0000" stop="20261225133000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
+<programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Energía pilates</title></programme>
+<programme start="20261225140000 +0000" stop="20261225143000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Vive fit</title></programme>
+<programme start="20261225143000 +0000" stop="20261225150000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
+<programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Pan Nuestro</title></programme>
+<programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
+<programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
+<programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
+<programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
+<programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Secretos</title></programme>
+<programme start="20261225203000 +0000" stop="20261225213000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Milagros</title></programme>
+<programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
+<programme start="20261225220000 +0000" stop="20261225223000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Programa Pagado</title></programme>
+<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
+<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
+<programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Ojitos hechiceros</title></programme>
+<programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Ojitos hechiceros</title></programme>
+<programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Combo Amarillo</title></programme>
+<programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261226050000 +0000" stop="20261226053000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
+<programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los Tomalá Cabeza influencers</title></programme>
+<programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">3 Familias</title></programme>
+<programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Así pasa</title></programme>
+<programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
+<programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los García</title></programme>
+<programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Secretos</title></programme>
+<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Punto límite</title></programme>
+<programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Crónicas urbanas</title></programme>
+<programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Programa Pagado</title></programme>
+<programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
+<programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Vive fit</title></programme>
+<programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
+<programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">El Pan Nuestro</title></programme>
+<programme start="20261226153000 +0000" stop="20261226163000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Esta semana</title></programme>
+<programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">América 360</title></programme>
+<programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">My Biotin: Avance en belleza, cabello con más volumen, piel más suave</title></programme>
+<programme start="20261226173000 +0000" stop="20261226190000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">En Contacto</title></programme>
+<programme start="20261226190000 +0000" stop="20261226203000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los hackers de la farándula</title></programme>
+<programme start="20261226203000 +0000" stop="20261226220000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Resumen de ``Los García``</title></programme>
+<programme start="20261226220000 +0000" stop="20261227000000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Resumen semanal: 3 familias</title></programme>
+<programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Televistazo sábado</title></programme>
+<programme start="20261227003000 +0000" stop="20261227033000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Ojitos hechiceros</title></programme>
+<programme start="20261227033000 +0000" stop="20261227050000 +0000" channel="EcuavisaInternacional.ec@SD"><title lang="es">Los hackers de la farándula</title></programme>
+<programme start="20261225050000 +0000" stop="20261225110000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación</title></programme>
+<programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pare de sufrir</title></programme>
+<programme start="20261225113000 +0000" stop="20261225140000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
+<programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="Gamavision.ec@SD"><title lang="es">Ventas Mundo TV</title></programme>
+<programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="Gamavision.ec@SD"><title lang="es">Vidas y bebidas</title></programme>
+<programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="Gamavision.ec@SD"><title lang="es">Con Olor a Región</title></programme>
+<programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="Gamavision.ec@SD"><title lang="es">Conquista del sabor</title></programme>
+<programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="Gamavision.ec@SD"><title lang="es">Catadores</title></programme>
+<programme start="20261225180000 +0000" stop="20261225190000 +0000" channel="Gamavision.ec@SD"><title lang="es">Conquista del sabor</title></programme>
+<programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pelicula para nosotros</title></programme>
+<programme start="20261225200000 +0000" stop="20261225203000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
+<programme start="20261225203000 +0000" stop="20261225213000 +0000" channel="Gamavision.ec@SD"><title lang="es">Puro Teatro</title></programme>
+<programme start="20261225213000 +0000" stop="20261226010000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
+<programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pelicula para nosotros</title></programme>
+<programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="Gamavision.ec@SD"><title lang="es">Virgencitas Ecuador</title></programme>
+<programme start="20261226030000 +0000" stop="20261226050000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación navideña</title></programme>
+<programme start="20261226050000 +0000" stop="20261226110000 +0000" channel="Gamavision.ec@SD"><title lang="es">Programación</title></programme>
+<programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="Gamavision.ec@SD"><title lang="es">Pare de sufrir</title></programme>
+<programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="Gamavision.ec@SD"><title lang="es">Encanto de Japón</title></programme>
+<programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="Gamavision.ec@SD"><title lang="es">Colombiar</title></programme>
+<programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="Gamavision.ec@SD"><title lang="es">Fuerza latina</title></programme>
+<programme start="20261226130000 +0000" stop="20261226153000 +0000" channel="Gamavision.ec@SD"><title lang="es">Todo lo que sé</title></programme>
+<programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="Gamavision.ec@SD"><title lang="es">Guerreros invencibles</title></programme>
+<programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="Gamavision.ec@SD"><title lang="es">La cocina de mi abuela</title></programme>
+<programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="Gamavision.ec@SD"><title lang="es">Con Olor a Región</title></programme>
+<programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="Gamavision.ec@SD"><title lang="es">A la conquista del sabor</title></programme>
+<programme start="20261226200000 +0000" stop="20261226210000 +0000" channel="Gamavision.ec@SD"><title lang="es">Espejo retrovisor</title></programme>
+<programme start="20261226210000 +0000" stop="20261226213000 +0000" channel="Gamavision.ec@SD"><title lang="es">El vuelo de México</title></programme>
+<programme start="20261226213000 +0000" stop="20261226220000 +0000" channel="Gamavision.ec@SD"><title lang="es">Catadores</title></programme>
+<programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="Gamavision.ec@SD"><title lang="es">Tv Médica</title></programme>
+<programme start="20261226230000 +0000" stop="20261226233000 +0000" channel="Gamavision.ec@SD"><title lang="es">Educación financiera</title></programme>
+<programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="Gamavision.ec@SD"><title lang="es">Ecuador sobre ruedas</title></programme>
+<programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="Gamavision.ec@SD"><title lang="es">War super estrellas del ring</title></programme>
+<programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="Gamavision.ec@SD"><title lang="es">Puro Teatro</title></programme>
+<programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="Gamavision.ec@SD"><title lang="es">Cada vida importa</title></programme>
+<programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="Gamavision.ec@SD"><title lang="es">El reportero</title></programme>
+<programme start="20261227033000 +0000" stop="20261227043000 +0000" channel="Gamavision.ec@SD"><title lang="es">Memorias</title></programme>
+<programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="Gamavision.ec@SD"><title lang="es">RPM</title></programme>
+<programme start="20261225043000 +0000" stop="20261225053000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
+<programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
+<programme start="20261225063000 +0000" stop="20261225073000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ser</title></programme>
+<programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
+<programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
+<programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
+<programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
+<programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="IntiTV.ec@SD"><title lang="es">Yoga terapia</title></programme>
+<programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive fit</title></programme>
+<programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
+<programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="IntiTV.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
+<programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="IntiTV.ec@SD"><title lang="es">Inteligencia ancestral</title></programme>
+<programme start="20261225123000 +0000" stop="20261225133000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
+<programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="IntiTV.ec@SD"><title lang="es">Mamás que hacen historia</title></programme>
+<programme start="20261225140000 +0000" stop="20261225150000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="IntiTV.ec@SD"><title lang="es">Searching for Answers</title></programme>
+<programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
+<programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
+<programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
+<programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
+<programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="IntiTV.ec@SD"><title lang="es">Transición hacia la sanación</title></programme>
+<programme start="20261225180000 +0000" stop="20261225183000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
+<programme start="20261225183000 +0000" stop="20261225190000 +0000" channel="IntiTV.ec@SD"><title lang="es">Science of the Soul</title></programme>
+<programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261225193000 +0000" stop="20261225203000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ruta ancestral</title></programme>
+<programme start="20261225203000 +0000" stop="20261225210000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
+<programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
+<programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sanaciones con Bob Linde</title></programme>
+<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261225233000 +0000" stop="20261226000000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
+<programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive verde &amp; rebelde</title></programme>
+<programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
+<programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
+<programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="IntiTV.ec@SD"><title lang="es">Amarquía</title></programme>
+<programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="IntiTV.ec@SD"><title lang="es">Muertes de películas</title></programme>
+<programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="IntiTV.ec@SD"><title lang="es">Documental Amarukan, el retorno de la pachamama</title></programme>
+<programme start="20261226043000 +0000" stop="20261226053000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261226043000 +0000" stop="20261226053000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
+<programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sexualidad integral</title></programme>
+<programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="IntiTV.ec@SD"><title lang="es">Ser</title></programme>
+<programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
+<programme start="20261226080000 +0000" stop="20261226083000 +0000" channel="IntiTV.ec@SD"><title lang="es">Medita conmigo</title></programme>
+<programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
+<programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vida Tai Chi</title></programme>
+<programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="IntiTV.ec@SD"><title lang="es">Yoga terapia</title></programme>
+<programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive fit</title></programme>
+<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="IntiTV.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
+<programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="IntiTV.ec@SD"><title lang="es">Del huerto a la mesa</title></programme>
+<programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
+<programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="IntiTV.ec@SD"><title lang="es">Good Mood</title></programme>
+<programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="IntiTV.ec@SD"><title lang="es">Mamás que hacen historia</title></programme>
+<programme start="20261226140000 +0000" stop="20261226143000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
+<programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="IntiTV.ec@SD"><title lang="es">Inteligencia ancestral</title></programme>
+<programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
+<programme start="20261226153000 +0000" stop="20261226160000 +0000" channel="IntiTV.ec@SD"><title lang="es">Amarquía</title></programme>
+<programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
+<programme start="20261226163000 +0000" stop="20261226170000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive verde &amp; rebelde</title></programme>
+<programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="IntiTV.ec@SD"><title lang="es">Searching for Answers</title></programme>
+<programme start="20261226183000 +0000" stop="20261226190000 +0000" channel="IntiTV.ec@SD"><title lang="es">Science of the Soul</title></programme>
+<programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="IntiTV.ec@SD"><title lang="es">De esto no se habla en la mesa</title></programme>
+<programme start="20261226200000 +0000" stop="20261226210000 +0000" channel="IntiTV.ec@SD"><title lang="es">De sol a sol con Shairy Quimbo</title></programme>
+<programme start="20261226210000 +0000" stop="20261226213000 +0000" channel="IntiTV.ec@SD"><title lang="es">Lo aprendi en INTI</title></programme>
+<programme start="20261226213000 +0000" stop="20261226220000 +0000" channel="IntiTV.ec@SD"><title lang="es">Inteligencia ancestral</title></programme>
+<programme start="20261226220000 +0000" stop="20261226223000 +0000" channel="IntiTV.ec@SD"><title lang="es">Música medicina</title></programme>
+<programme start="20261226223000 +0000" stop="20261226230000 +0000" channel="IntiTV.ec@SD"><title lang="es">Amarquía</title></programme>
+<programme start="20261226230000 +0000" stop="20261226233000 +0000" channel="IntiTV.ec@SD"><title lang="es">Crecer sin límites</title></programme>
+<programme start="20261226233000 +0000" stop="20261227000000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive verde &amp; rebelde</title></programme>
+<programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple</title></programme>
+<programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="IntiTV.ec@SD"><title lang="es">Sanaciones con Bob Linde</title></programme>
+<programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="IntiTV.ec@SD"><title lang="es">Vive simple Edición Galápagos</title></programme>
+<programme start="20261227013000 +0000" stop="20261227023000 +0000" channel="IntiTV.ec@SD"><title lang="es">Pachacutec</title></programme>
+<programme start="20261227023000 +0000" stop="20261227033000 +0000" channel="IntiTV.ec@SD"><title lang="es">La profecía del munay</title></programme>
+<programme start="20261227033000 +0000" stop="20261227043000 +0000" channel="IntiTV.ec@SD"><title lang="es">Documental Amarukan, el retorno de la pachamama</title></programme>
+<programme start="20261227043000 +0000" stop="20261227053000 +0000" channel="IntiTV.ec@SD"><title lang="es">De la Chancla al Nirvana</title></programme>
+<programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pasión y Poder</title></programme>
+<programme start="20261225060000 +0000" stop="20261225071500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
+<programme start="20261225071500 +0000" stop="20261225080000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">C.S.I. Miami</title><desc lang="es">Investigadores con grandes habilidades salen a las calles, playas y pantanos de Miami con un Humvee y la capacidad de arrestar a cualquier sospechoso.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/csi_miami.jpg</image></programme>
+<programme start="20261225080000 +0000" stop="20261225084500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Juana la virgen</title></programme>
+<programme start="20261225084500 +0000" stop="20261225091500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chapulín Colorado</title><desc lang="es">Una serie creada por Roberto Gómez Bolaños que relata las aventuras de un Superhéroe, reconocido por su Chipote Chillón y sus divertidas frases.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chapulin_colorado.jpg</image></programme>
+<programme start="20261225091500 +0000" stop="20261225100000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
+<programme start="20261225100000 +0000" stop="20261225104500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Estelar</title></programme>
+<programme start="20261225104500 +0000" stop="20261225143000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Matinal</title></programme>
+<programme start="20261225143000 +0000" stop="20261225170000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">EsTAmañana</title></programme>
+<programme start="20261225170000 +0000" stop="20261225180000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Central</title></programme>
+<programme start="20261225200000 +0000" stop="20261225213000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Mi corazón es tuyo</title></programme>
+<programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Porque El Amor Manda</title></programme>
+<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
+<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">100 Ecuatorianos dicen</title></programme>
+<programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Estelar</title></programme>
+<programme start="20261226020000 +0000" stop="20261226033000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
+<programme start="20261226033000 +0000" stop="20261226043000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pecados y rosas</title></programme>
+<programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Deporte Total</title></programme>
+<programme start="20261226050000 +0000" stop="20261226051500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pasión y Poder</title></programme>
+<programme start="20261226051500 +0000" stop="20261226060000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Pasión y Poder</title></programme>
+<programme start="20261226060000 +0000" stop="20261226071500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Masterchef Ecuador</title></programme>
+<programme start="20261226071500 +0000" stop="20261226080000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">C.S.I. Miami</title><desc lang="es">Investigadores con grandes habilidades salen a las calles, playas y pantanos de Miami con un Humvee y la capacidad de arrestar a cualquier sospechoso.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/csi_miami.jpg</image></programme>
+<programme start="20261226080000 +0000" stop="20261226084500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Juana la virgen</title></programme>
+<programme start="20261226084500 +0000" stop="20261226091500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chapulín Colorado</title><desc lang="es">Una serie creada por Roberto Gómez Bolaños que relata las aventuras de un Superhéroe, reconocido por su Chipote Chillón y sus divertidas frases.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chapulin_colorado.jpg</image></programme>
+<programme start="20261226091500 +0000" stop="20261226100000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
+<programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Tres Patines</title></programme>
+<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Documentales de Animales</title></programme>
+<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Documentales de Animales</title></programme>
+<programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Como dice el dicho</title></programme>
+<programme start="20261226130000 +0000" stop="20261226150000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Tventas</title></programme>
+<programme start="20261226150000 +0000" stop="20261226160000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El Chavo del Ocho</title><desc lang="es">Las aventuras del chavo, un niño de 8 años y sus amigos, Kiko, la Chilindrina, Ñoño que viven en la misma vecindad.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/el_chavo_del_ocho.jpg</image></programme>
+<programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Los Simpson</title><desc lang="es">Una parodia satírica que cuenta las aventuras de los famosos personajes Homero, Marge, Bart, Lisa y Maggie de Springfield.</desc><image>https://imagenes.gatotv.com/categorias/programas/miniatura/los_simpson.png</image></programme>
+<programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">A confirmar</title></programme>
+<programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Largometraje</title></programme>
+<programme start="20261226193000 +0000" stop="20261226200000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Cine</title></programme>
+<programme start="20261226200000 +0000" stop="20261226213000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Cine</title></programme>
+<programme start="20261226213000 +0000" stop="20261226230000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Cine</title></programme>
+<programme start="20261226230000 +0000" stop="20261227010000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Sábados de cine</title></programme>
+<programme start="20261227010000 +0000" stop="20261227020500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">Teleamazonas Noticias Central</title></programme>
+<programme start="20261227020500 +0000" stop="20261227030500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">El buscador</title></programme>
+<programme start="20261227030500 +0000" stop="20261227040000 +0000" channel="Teleamazonas.ec@SD"><title lang="es">América Vive</title></programme>
+<programme start="20261227040000 +0000" stop="20261227061500 +0000" channel="Teleamazonas.ec@SD"><title lang="es">La gran aventura del cine</title></programme>
 </tv>
